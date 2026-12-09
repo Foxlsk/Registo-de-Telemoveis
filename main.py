@@ -11,10 +11,10 @@ def menu():
     criartabela()
     while True:
         print("\nBem-vindo à nossa humilde loja de reparações de telemoveis!")
-        print("      =====Jorge&Telemoveis=====")
-        print("\n--- Menu ---")
+        print("\nJorge&Telemoveis")
+        print("\nMenu")
         print("1. Inserir Telemovel")
-        print("2. Listar Telemovel")
+        print("2. Listar Telemoveis")
         print("3. Apagar Telemovel")
         print("4. Alterar Telemovel")
         print("5. Exportar para CSV/PDF")
