@@ -3,7 +3,7 @@
 ## 1. Identificação do Projeto
 * **Projeto:** Sistema de Gestão para Loja de Reparações de Telemóveis
 * **Autor(es):** Dinis Nogueira (n.º 02) e Luis Muxinda (n.º 05)
-* **Turma:** [A tua turma]
+* **Turma:** TIG3
 
 ## 2. Descrição e Objetivo da Aplicação
 Esta aplicação foi desenvolvida em Python para gerir os serviços de uma loja de reparações de telemóveis ("Jorge & Telemóveis"). O objetivo principal é abandonar os registos em papel, permitindo à loja guardar, consultar, alterar e eliminar informações sobre clientes e os respetivos equipamentos avariados. Além disso, o sistema gera automaticamente números de ticket para cada reparação e permite exportar relatórios.
